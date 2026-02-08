@@ -1,0 +1,22 @@
+{
+	"temperature": "+12 °C",
+	"wind": "26 km/h",
+	"description": "Sunny",
+	"forecast": [
+		{
+			"day": "1",
+			"temperature": "+13 °C",
+			"wind": "42 km/h"
+		},
+		{
+			"day": "2",
+			"temperature": "+12 °C",
+			"wind": "43 km/h"
+		},
+		{
+			"day": "3",
+			"temperature": "+13 °C",
+			"wind": "33 km/h"
+		}
+	]
+}
